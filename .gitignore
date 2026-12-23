@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/analysis.R
+!/sensitivity.R
+!/example/
+!/example/01.example.xlsx
+!/example/02.example.xlsx
+!/example/03.example.xlsx
+!/example/04.example.xlsx
+!/example/05.example.xlsx
+!/example/06.example.xlsx
+!/example/07.example.xlsx
+!/example/sources.csv
